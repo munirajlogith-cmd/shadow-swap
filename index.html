@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Shadow Swap — A Two-World Puzzle</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <header class="topbar">
+      <div class="brand">◐ SHADOW <b>SWAP</b></div>
+      <div class="stats"><span id="levelLabel">LEVEL 1 / 5</span><span id="timerLabel">TIME 00:00</span><span id="scoreLabel">SCORE 0</span></div>
+    </header>
+    <section class="game-shell">
+      <div class="canvas-wrap">
+        <canvas id="gameCanvas" width="960" height="540" aria-label="Shadow Swap game area"></canvas>
+        <div id="overlay" class="overlay">
+          <div class="panel">
+            <div class="eyebrow">A TWO-WORLD PUZZLE PLATFORMER</div>
+            <h1 id="overlayTitle">SHADOW <span>SWAP</span></h1>
+            <p id="overlayText">Two worlds. One way out. Switch realities, collect light shards, and find the portal.</p>
+            <button id="primaryBtn">START GAME →</button>
+            <p class="small-note">Move: A / D or ← / → · Jump: W / ↑ / Space · Switch: E</p>
+          </div>
+        </div>
+      </div>
+      <div class="controlbar">
+        <div class="world-indicator"><i id="worldDot"></i><span id="worldLabel">LIGHT WORLD</span></div>
+        <div class="control-hint">A / D Move · SPACE Jump · E Switch · P Pause</div>
+        <div class="actions">
+          <button id="switchBtn">◐ SWITCH</button><button id="pauseBtn">Ⅱ PAUSE</button><button id="restartBtn">↻ RESTART</button>
+        </div>
+      </div>
+      <div class="mobile-controls">
+        <div><button data-key="left">←</button><button data-key="right">→</button></div>
+        <div><button data-key="switch">◐</button><button data-key="jump">↑</button></div>
+      </div>
+    </section>
+    <footer><span>TIP: Some platforms exist in only one world.</span><span>COLLECT SHARDS · ACTIVATE THE SWITCH · REACH THE PORTAL</span></footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
